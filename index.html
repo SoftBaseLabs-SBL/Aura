@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AURA — Carry the Light</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-aura="iris">
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader">
+  <div class="loader__mark" aria-hidden="true">
+    <span>A</span><span>U</span><span>R</span><span>A</span>
+  </div>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__ring"></div>
+  <div class="cursor__dot"></div>
+</div>
+
+<!-- ============ ATMOSPHERE OVERLAYS ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand" data-cursor>AURA</a>
+  <nav class="nav__links">
+    <a href="#collection" data-cursor>Collection</a>
+    <a href="#craft" data-cursor>Craft</a>
+    <a href="#tech" data-cursor>Technology</a>
+    <a href="#film" data-cursor>Film</a>
+  </nav>
+  <a href="#reserve" class="btn btn--ghost nav__cta" data-cursor>Reserve</a>
+  <button class="nav__burger" id="burger" aria-label="Menu" data-cursor><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" data-parallax="0.18">
+      <img src="assets/hero-main.png" alt="The Aura handbag, holographic silver, floating in a concrete studio" />
+    </div>
+    <div class="hero__scrim"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow reveal-up" data-delay="0">The 2026 Collection</p>
+      <h1 class="hero__title">
+        <span class="line"><span class="w">Carry</span> <span class="w">the</span></span>
+        <span class="line italic"><span class="w">Light.</span></span>
+      </h1>
+      <p class="hero__sub reveal-up" data-delay="0.5">A sculptural carbon-fibre monocoque, edge-lit by hand. Three auras, one impossible silhouette.</p>
+      <div class="hero__actions reveal-up" data-delay="0.7">
+        <a href="#collection" class="btn btn--solid" data-cursor>Discover the collection</a>
+        <a href="#film" class="btn btn--text" data-cursor>Watch the film <span class="arr">→</span></a>
+      </div>
+    </div>
+
+    <a href="#collection" class="scrollcue" data-cursor aria-label="Scroll down">
+      <span class="scrollcue__label">Scroll to enter</span>
+      <span class="scrollcue__line"><i></i></span>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row">
+      <span>Iris</span><span class="dot">✦</span><span>Ember</span><span class="dot">✦</span><span>Cobalt</span><span class="dot">✦</span>
+      <span>Iris</span><span class="dot">✦</span><span>Ember</span><span class="dot">✦</span><span>Cobalt</span><span class="dot">✦</span>
+      <span>Iris</span><span class="dot">✦</span><span>Ember</span><span class="dot">✦</span><span>Cobalt</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ============ COLORWAYS / SWITCHER ============ -->
+  <section class="collection" id="collection">
+    <div class="collection__head">
+      <p class="eyebrow reveal-up">Three Auras</p>
+      <h2 class="section-title reveal-up">Choose your <em>light.</em></h2>
+    </div>
+
+    <div class="switch">
+      <div class="switch__stage">
+        <div class="switch__glow" id="swGlow"></div>
+        <div class="switch__imgs" id="swImgs">
+          <img class="is-active" data-aura="iris"  src="assets/hero-main.png" alt="Aura Iris — holographic silver" />
+          <img                    data-aura="ember" src="assets/ember.png"     alt="Aura Ember — rose gold" />
+          <img                    data-aura="cobalt" src="assets/cobalt.png"   alt="Aura Cobalt — electric blue" />
+        </div>
+        <div class="switch__price" id="swPrice">$6,800</div>
+      </div>
+
+      <div class="switch__panel">
+        <div class="switch__meta" id="swMeta">
+          <div class="switch__item is-active" data-aura="iris">
+            <p class="switch__finish">Holographic Silver</p>
+            <h3 class="switch__name">Aura <em>Iris</em></h3>
+            <p class="switch__desc">A carbon weave sealed beneath a holographic glaze that fractures every light into full spectrum. The original aura.</p>
+          </div>
+          <div class="switch__item" data-aura="ember">
+            <p class="switch__finish">Rose Gold</p>
+            <h3 class="switch__name">Aura <em>Ember</em></h3>
+            <p class="switch__desc">A warm metallic rose, mirror-polished and wrapped over a carbon core. Light pooled and held, like dusk on chrome.</p>
+          </div>
+          <div class="switch__item" data-aura="cobalt">
+            <p class="switch__finish">Electric Blue</p>
+            <h3 class="switch__name">Aura <em>Cobalt</em></h3>
+            <p class="switch__desc">Deep electric blue with a luminous seam that burns cool in the dark. Engineered to be seen from across the room.</p>
+          </div>
+        </div>
+
+        <div class="switch__controls" role="tablist" aria-label="Choose a colorway">
+          <button class="swatch is-active" data-aura="iris" data-cursor role="tab" aria-selected="true"><i></i><span>Iris</span></button>
+          <button class="swatch" data-aura="ember" data-cursor role="tab" aria-selected="false"><i></i><span>Ember</span></button>
+          <button class="swatch" data-aura="cobalt" data-cursor role="tab" aria-selected="false"><i></i><span>Cobalt</span></button>
+        </div>
+
+        <a href="#reserve" class="btn btn--solid switch__cta" data-cursor>Reserve this aura</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CRAFT ============ -->
+  <section class="craft" id="craft">
+    <div class="craft__grid">
+      <div class="craft__media" data-parallax="0.1">
+        <img src="assets/iris-components.png" alt="The Aura disassembled into three carbon vessels" />
+        <span class="craft__cap">Fig. 01 — The monocoque parts into three vessels.</span>
+      </div>
+      <div class="craft__text">
+        <p class="eyebrow reveal-up">The Craft</p>
+        <h2 class="section-title reveal-up">Sculpted, <em>not stitched.</em></h2>
+        <p class="craft__lead reveal-up">There is no seam to find because there is no seam. Each Aura is laid as a single carbon-fibre monocoque, cured under pressure, then finished entirely by hand.</p>
+        <p class="craft__body reveal-up">The holographic lamination is applied in seven passes. The light channel is routed by hand into the shell, polished, and sealed flush. Two hundred hours from weave to glow.</p>
+        <div class="stats">
+          <div class="stat reveal-up"><b data-count="214">214</b><span>hours per piece</span></div>
+          <div class="stat reveal-up"><b data-count="7">7</b><span>lamination passes</span></div>
+          <div class="stat reveal-up"><b>1</b><span>continuous shell</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDGE-LIT TECH ============ -->
+  <section class="tech" id="tech">
+    <div class="tech__bg" data-parallax="0.14">
+      <img src="assets/cobalt.png" alt="Aura Cobalt with its edge-light illuminated" />
+    </div>
+    <div class="tech__scrim"></div>
+    <div class="tech__inner">
+      <p class="eyebrow reveal-up">Edge-Lit</p>
+      <h2 class="section-title tech__title reveal-up">Light, engineered <em>into the seam.</em></h2>
+      <p class="tech__lead reveal-up">A continuous light-guide runs the entire silhouette — a single uninterrupted line of luminance that wakes at a touch and breathes while you carry it.</p>
+      <ul class="tech__list">
+        <li class="reveal-up"><b>Continuous light-guide</b><span>One unbroken seam of light, edge to edge.</span></li>
+        <li class="reveal-up"><b>8-hour luminance</b><span>A full evening on a single charge.</span></li>
+        <li class="reveal-up"><b>Tap to wake</b><span>Touch the clasp; the aura rises.</span></li>
+        <li class="reveal-up"><b>Weather-sealed</b><span>IP54, finished to disappear.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FILM ============ -->
+  <section class="film" id="film">
+    <div class="film__frame">
+      <video id="filmVideo" playsinline muted loop preload="metadata" poster="assets/trio.png">
+        <source src="assets/showcase.mp4" type="video/mp4" />
+      </video>
+      <div class="film__overlay">
+        <p class="eyebrow reveal-up">The Film</p>
+        <h2 class="section-title film__title reveal-up">Aura, <em>in motion.</em></h2>
+      </div>
+      <button class="film__sound" id="filmSound" data-cursor aria-label="Toggle sound">
+        <span class="film__sound-ico" data-state="muted">Sound on</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ DETAIL CLOSE-UPS ============ -->
+  <section class="detail" id="detail">
+    <div class="detail__head">
+      <p class="eyebrow reveal-up">In Detail</p>
+      <h2 class="section-title reveal-up">Closer.</h2>
+    </div>
+    <div class="detail__grid">
+      <figure class="detail__card detail__card--tall reveal-up" data-cursor>
+        <div class="detail__img"><img src="assets/ember.png" alt="The sculpted handle of the Aura" data-parallax="0.06" /></div>
+        <figcaption><b>The handle</b><span>A single arc, cast and polished as one.</span></figcaption>
+      </figure>
+      <figure class="detail__card reveal-up" data-cursor>
+        <div class="detail__img"><img src="assets/hero-main.png" alt="Holographic carbon weave detail" data-parallax="0.06" /></div>
+        <figcaption><b>The weave</b><span>Holographic carbon, glazed seven times.</span></figcaption>
+      </figure>
+      <figure class="detail__card reveal-up" data-cursor>
+        <div class="detail__img"><img src="assets/cobalt.png" alt="The luminous edge channel" data-parallax="0.06" /></div>
+        <figcaption><b>The seam</b><span>A continuous channel of cool light.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ RESERVE / CTA ============ -->
+  <section class="reserve" id="reserve">
+    <div class="reserve__inner">
+      <p class="eyebrow reveal-up">The List</p>
+      <h2 class="reserve__title">
+        <span class="line"><span class="w">Reserve</span> <span class="w">your</span></span>
+        <span class="line italic"><span class="w">Aura.</span></span>
+      </h2>
+      <p class="reserve__sub reveal-up">The 2026 collection opens to the list first. Three hundred pieces, numbered. Leave your name in the light.</p>
+      <form class="reserve__form reveal-up" id="reserveForm">
+        <input type="email" required placeholder="Your email address" aria-label="Email address" data-cursor />
+        <button type="submit" class="btn btn--solid" data-cursor>Join the list</button>
+      </form>
+      <p class="reserve__note" id="reserveNote" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__wordmark" data-cursor>AURA</div>
+  <div class="footer__cols">
+    <div class="footer__col">
+      <span class="footer__h">Collection</span>
+      <a href="#collection" data-cursor>Iris</a>
+      <a href="#collection" data-cursor>Ember</a>
+      <a href="#collection" data-cursor>Cobalt</a>
+    </div>
+    <div class="footer__col">
+      <span class="footer__h">House</span>
+      <a href="#craft" data-cursor>The Craft</a>
+      <a href="#tech" data-cursor>Technology</a>
+      <a href="#film" data-cursor>The Film</a>
+    </div>
+    <div class="footer__col">
+      <span class="footer__h">Contact</span>
+      <a href="#reserve" data-cursor>Reserve</a>
+      <a href="mailto:atelier@aura.studio" data-cursor>atelier@aura.studio</a>
+      <a href="#top" data-cursor>Back to top ↑</a>
+    </div>
+  </div>
+  <div class="footer__base">
+    <span>© 2026 Aura Atelier. All light reserved.</span>
+    <span>Carry the Light.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
